@@ -20,12 +20,8 @@
 ### 🔆 Backend of bank/tsp built using Java and Spring with Postgresql.
 ### 🔆 Backend of payment processor built with NodeJS and Postgresql.
 ### 🔆 Data Transfer Objects, Tokenization, Hash-based Message Authentication Code, Model-View-Controller, Fraud Prevention Rules, and much more!
-### 🔆 !TUNE IN FOR THE YOUTUBE DEMO RELEASE ON OCTOBER 2026 SHOWCASING THE Minimum Viable Product!
 
-#### 🏗️ Current Goal: Finish Monfin MVP by Oct. 2026, showcase its awesomeness, and land an entry-level Software Engineering job to take my limits to the sky.
-
-#### 🌠 Next Goal: Add features and more extensive security procedures to Monfin.
-#### 🌠 Next Goal (continued): Add a payment credential platform (e.g. like Wallet) built using Flutter that will communicate with Monfin.
+#### 🏗️ Current Goal: Finish Monfin MVP by end of 2026, showcase its awesomeness, and land an entry-level Software Engineering job to take my limits to the sky.
 
 <!--
 **sehyeon97/sehyeon97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
